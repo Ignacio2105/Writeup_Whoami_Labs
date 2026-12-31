@@ -1,20 +1,6 @@
 # Cybersecurity | Ethical Hacking & Penetration Testing
 
-Repositorio dedicado a documentar laboratorios prácticos de ciberseguridad, con enfoque en **Hacking Ético, Pentesting y Seguridad Ofensiva**. Aquí recopilo procedimientos técnicos, metodologías, herramientas y hallazgos obtenidos durante la resolución de laboratorios de la plataforma **WHOAMI-LABS**.
-
-## About Me
-
-Soy egresado de **Ingeniería de Sistemas e Informática por la Universidad Tecnológica del Perú (UTP)**, perteneciente al décimo superior durante mi formación universitaria.
-
-Mi enfoque profesional está orientado a la ciberseguridad, especialmente en **Ethical Hacking, Penetration Testing y análisis de vulnerabilidades**. Me interesa comprender cómo se identifican, analizan y explotan las debilidades de seguridad, así como desarrollar criterios técnicos para evaluar riesgos y proponer medidas de mitigación.
-
-Este repositorio forma parte de mi proceso de aprendizaje y desarrollo profesional, y busca evidenciar mis habilidades mediante ejercicios prácticos y documentación técnica.
-
-## Repository Overview
-
-El repositorio contiene write-ups de laboratorios desarrollados en [WHOAMI-LABS](https://whoami-labs.com/), una plataforma de aprendizaje práctico en ciberseguridad.
-
-Cada write-up documenta el proceso seguido durante la resolución del laboratorio, incluyendo las técnicas utilizadas, los comandos ejecutados, el análisis de resultados y las conclusiones obtenidas.
+Repositorio dedicado a documentar laboratorios prácticos de ciberseguridad, con enfoque en **Hacking Ético, Pentesting y Seguridad Ofensiva**. Aquí recopilo procedimientos técnicos, metodologías, herramientas y hallazgos obtenidos durante la resolución de laboratorios de la plataforma [WHOAMI-LABS](https://whoami-labs.com/).
 
 ### Skills & Technical Areas
 
